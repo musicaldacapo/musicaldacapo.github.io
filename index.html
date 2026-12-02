@@ -873,42 +873,39 @@
   .caida, .luces { animation: none; display: none; }
 }
 
-/* ── BLACK FRIDAY ── */
-.bf-card {
-  background: linear-gradient(135deg, #111 0%, #2a1a0a 100%);
+/* ── ESPECIAL REGALOS NAVIDAD ── */
+.regalos-card {
+  background: linear-gradient(135deg, #0e3d1f 0%, #145f2b 100%);
   color: #fff;
   padding: 24px;
   position: relative;
-  border: 2px solid var(--naranja);
+  border: 2px solid #f1c40f;
 }
-.bf-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
-.bf-tag {
-  background: var(--naranja); color: #111; font-weight: 800; font-size: 11px;
+.rg-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+.rg-tag {
+  background: var(--rojo); color: #fff; font-weight: 800; font-size: 11px;
   letter-spacing: .12em; text-transform: uppercase; padding: 5px 12px; border-radius: 50px;
 }
-.bf-titulo {
-  font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 900;
-}
-.bf-titulo span { color: var(--naranja); }
-.bf-sub { font-size: 13px; color: rgba(255,255,255,.65); margin-bottom: 18px; }
-.bf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
-.bf-item {
-  background: rgba(255,255,255,.07);
-  border: 1.5px solid rgba(242,140,40,.45);
+.rg-titulo { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 900; }
+.rg-titulo span { color: #f1c40f; }
+.rg-sub { font-size: 13px; color: rgba(255,255,255,.75); margin-bottom: 18px; }
+.rg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.rg-item {
+  background: rgba(255,255,255,.1);
+  border: 1.5px solid rgba(241,196,15,.45);
   border-radius: 14px; padding: 16px;
   display: flex; flex-direction: column; gap: 6px;
 }
-.bf-item .bf-nombre { font-weight: 700; font-size: 15px; }
-.bf-item .bf-tipo { font-size: 12px; color: rgba(255,255,255,.6); }
-.bf-precio { font-size: 32px; font-weight: 800; color: var(--naranja); line-height: 1; }
-.bf-extra { font-size: 12px; color: #7be3a0; font-weight: 600; }
-.bf-item .btn-consultar { align-self: flex-start; margin-top: auto; }
-.bf-ver {
-  display: inline-block; margin-top: 16px; color: var(--naranja);
-  font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: underline;
-}
-@media (max-width: 640px) { .bf-grid { grid-template-columns: 1fr; } }
-
+.rg-emo { font-size: 34px; line-height: 1; }
+.rg-img { width: 100%; height: 120px; object-fit: contain; background: #fff; border-radius: 10px; }
+.rg-nombre { font-weight: 700; font-size: 16px; }
+.rg-desc { font-size: 12.5px; line-height: 1.45; color: rgba(255,255,255,.75); }
+.rg-precio { font-size: 28px; font-weight: 800; color: #f1c40f; line-height: 1; }
+.rg-extra { font-size: 12px; color: #7be3a0; font-weight: 600; }
+.rg-acciones { margin-top: auto; padding-top: 8px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.rg-ver { color: #f1c40f; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: underline; }
+@media (max-width: 640px) { .rg-grid { grid-template-columns: 1fr; } }
+    
 /* Etiqueta de oferta en la lista de guitarras */
 .guitarra-item.oferta { border-color: var(--naranja); background: var(--naranja-suave); }
 .oferta-badge {
@@ -975,39 +972,16 @@
         </div>
       </div>
     </div>
-<!-- BLACK FRIDAY -->
-<div class="card bf-card">
-  <div class="bf-top">
-    <span class="bf-tag">Black Friday</span>
-    <div class="bf-titulo">Ofertas en <span>guitarras</span></div>
+
+    <!-- ESPECIAL REGALOS NAVIDAD -->
+<div class="card regalos-card">
+  <div class="rg-top">
+    <span class="rg-tag">🎁 Ofertas</span>
+    <div class="rg-titulo">Especial <span>Regalos</span> Navidad 2026</div>
   </div>
-  <p class="bf-sub">Hasta fin de existencias. Consulta disponibilidad por WhatsApp.</p>
-  <div class="bf-grid">
-    <div class="bf-item">
-      <div class="bf-nombre">Admira Macarena</div>
-      <div class="bf-tipo">Guitarra flamenca</div>
-      <div class="bf-precio">250 €</div>
-      <a class="btn-consultar" target="_blank"
-         href="https://wa.me/34695908361?text=Hola,%20me%20interesa%20la%20oferta%20Black%20Friday%20de%20la%20Admira%20Macarena%20(250%20%E2%82%AC)">💬 Lo quiero</a>
-    </div>
-    <div class="bf-item">
-      <div class="bf-nombre">Alhambra Z-Nature</div>
-      <div class="bf-tipo">Guitarra clásica</div>
-      <div class="bf-precio">320 €</div>
-      <div class="bf-extra">✔ Incluye funda</div>
-      <a class="btn-consultar" target="_blank"
-         href="https://wa.me/34695908361?text=Hola,%20me%20interesa%20la%20oferta%20Black%20Friday%20de%20la%20Alhambra%20Z-Nature%20(320%20%E2%82%AC)">💬 Lo quiero</a>
-    </div>
-    <div class="bf-item">
-      <div class="bf-nombre">Admira Juanita</div>
-      <div class="bf-tipo">Guitarra clásica 4/4</div>
-      <div class="bf-precio">170 €</div>
-      <a class="btn-consultar" target="_blank"
-         href="https://wa.me/34695908361?text=Hola,%20me%20interesa%20la%20oferta%20Black%20Friday%20de%20la%20Admira%20Juanita%20(170%20%E2%82%AC)">💬 Lo quiero</a>
-    </div>
-  </div><!-- /bf-grid -->
-  <a class="bf-ver" onclick="mostrarLanding('Guitarras','Selección de guitarras españolas, acústicas y eléctricas.')">Ver todas las guitarras →</a>
-</div><!-- /bf-card -->
+  <p class="rg-sub">Una selección de instrumentos para regalar estas fiestas. Consulta disponibilidad y precio por WhatsApp.</p>
+  <div class="rg-grid" id="rg-grid"></div>
+</div>
     
     <!-- TARJETA INFO -->
     <div class="card info-card">
@@ -1255,14 +1229,14 @@ const guitarrasEspecificas = [
       html += '<div class="guitarra-grid">';
       guitarrasEspecificas.forEach(g => {
         const msg = encodeURIComponent(
-          g.oferta ? `Hola, me interesa la oferta Black Friday: ${g.nombre} (${g.precio})`
+          g.oferta ? `Hola, me interesa la oferta de Navidad: ${g.nombre} (${g.precio})`
                    : `Consulta sobre ${g.nombre}`);
         html += `<div class="guitarra-item ${g.oferta ? 'oferta' : ''}">
           <div class="guitarra-img">
             <img src="${g.img}" alt="${g.nombre}" onerror="this.src='https://via.placeholder.com/64?text=🎸'">
           </div>
           <div class="guitarra-info">
-            ${g.oferta ? '<span class="oferta-badge">Oferta Black Friday</span>' : ''}
+            ${g.oferta ? '<span class="oferta-badge">Oferta Navidad</span>' : ''}
             <div class="guitarra-nombre">${g.nombre}</div>
             <div class="guitarra-desc">${g.desc}</div>
             ${g.precio ? `<div class="guitarra-precio">${g.precio}${g.extra ? `<span class="guitarra-extra">✔ ${g.extra}</span>` : ''}</div>` : ''}
@@ -1364,6 +1338,42 @@ document.addEventListener('mouseover', function(e) {
     cont.appendChild(s);
   }
 })();
+
+  // ── ESPECIAL REGALOS NAVIDAD ──
+// Para añadir un producto, copia una línea y cambia los datos.
+// Campos opcionales: precio, extra (ej. "Incluye funda"), img (foto), landing (abre una sección de la web).
+const regalosNavidad = [
+  { emoji: "🎸", nombre: "Guitarras", desc: "Clásicas, flamencas, acústicas y eléctricas para empezar o regalar.", landing: ["Guitarras", "Selección de guitarras españolas, acústicas y eléctricas."] },
+  { emoji: "🥁", nombre: "Cajones flamencos", desc: "El regalo perfecto para iniciarse en el ritmo." },
+  { emoji: "🪕", nombre: "Ukeleles", desc: "Ligeros, fáciles y divertidos, para niños y adultos." },
+  { emoji: "🎹", nombre: "Teclados y pianos", desc: "Pianos digitales y teclados de iniciación." }
+  // Ejemplo de producto concreto:
+  // { nombre: "Cajón Ejemplo", desc: "Con funda incluida.", img: "img/cajon-ejemplo.jpg", precio: "89 €", extra: "Incluye funda" },
+];
+
+function renderRegalos() {
+  const cont = document.getElementById('rg-grid');
+  if (!cont) return;
+  cont.innerHTML = regalosNavidad.map((r, i) => {
+    const msg = encodeURIComponent(`Hola, me interesa ${r.nombre}${r.precio ? ' (' + r.precio + ')' : ''} para regalar en Navidad`);
+    return `<div class="rg-item">
+      ${r.img ? `<img class="rg-img" src="${r.img}" alt="${r.nombre}">` : `<div class="rg-emo">${r.emoji || '🎁'}</div>`}
+      <div class="rg-nombre">${r.nombre}</div>
+      <div class="rg-desc">${r.desc || ''}</div>
+      ${r.precio ? `<div class="rg-precio">${r.precio}</div>` : ''}
+      ${r.extra ? `<div class="rg-extra">✔ ${r.extra}</div>` : ''}
+      <div class="rg-acciones">
+        <a class="btn-consultar" target="_blank" href="https://wa.me/34695908361?text=${msg}">💬 Consultar</a>
+        ${r.landing ? `<a class="rg-ver" onclick="abrirRegalo(${i})">Ver modelos →</a>` : ''}
+      </div>
+    </div>`;
+  }).join('');
+}
+function abrirRegalo(i) {
+  const l = regalosNavidad[i].landing;
+  if (l) mostrarLanding(l[0], l[1]);
+}
+renderRegalos();
 </script>
 </body>
 </html>
