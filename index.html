@@ -1369,7 +1369,7 @@ function renderRegalos() {
       ${r.extra ? `<div class="rg-extra">✔ ${r.extra}</div>` : ''}
       <div class="rg-acciones">
         <a class="btn-consultar" target="_blank" href="https://wa.me/34695908361?text=${msg}">💬 Consultar</a>
-        ${r.landing ? `<a class="rg-ver" onclick="abrirRegalo(${i})">Ver modelos →</a>` : ''}
+         ${r.url ? `<a class="rg-ver" href="${r.url}">Ver modelos →</a>` : r.landing ? `<a class="rg-ver" onclick="abrirRegalo(${i})">Ver modelos →</a>` : ''}
       </div>
     </div>`;
   }).join('');
