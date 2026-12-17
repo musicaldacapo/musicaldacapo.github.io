@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teclados y Pianos Digitales | Musical da Capo · Córdoba</title>
+<meta name="description" content="Teclados y pianos digitales en Córdoba: Oqan QKB61, Casio CT-S300, Casio CDP-S110 y Oqan QP100. Compara precios y características.">
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--naranja:#f28c28;--naranja-oscuro:#c96e10;--suave:#fff5eb;--verde-ws:#25d366;--verde:#27ae60;--rojo:#e74c3c;--negro:#111;--fondo:#f4f1ee;--borde:#e8e2da;--sombra:0 4px 24px rgba(0,0,0,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--fondo);color:var(--negro);line-height:1.5}
+.barra{background:var(--negro);padding:14px 16px}
+.barra-in{max-width:980px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.barra img{height:40px;filter:brightness(0) invert(1);opacity:.92;display:block}
+.volver{background:var(--naranja);color:var(--negro);font-weight:700;font-size:14px;text-decoration:none;border-radius:50px;padding:9px 18px}
+main{max-width:980px;margin:0 auto;padding:26px 16px 40px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(26px,5vw,38px);font-weight:900;color:var(--naranja);line-height:1.15}
+.intro{color:#666;font-size:15px;margin:6px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:#fff;border-radius:16px;box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column}
+.cab{padding:18px 20px 6px}
+.marca{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--naranja)}
+.nombre{font-family:'Playfair Display',serif;font-size:26px;font-weight:700}
+.tipo{font-size:13px;color:#777}
+.precio{display:flex;align-items:baseline;gap:8px;padding:6px 20px 0}
+.precio b{font-size:32px;font-weight:800;color:var(--naranja-oscuro)}
+.precio span{font-size:12px;color:#999}
+.puntos{list-style:none;padding:10px 20px 4px}
+.puntos li{font-size:14px;padding-left:22px;position:relative;margin-bottom:3px}
+.puntos li::before{content:'✔';position:absolute;left:0;color:var(--verde);font-weight:700}
+.puntos li.no{color:#999}
+.puntos li.no::before{content:'✕';color:var(--rojo)}
+.sub{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#aaa;padding:12px 20px 6px}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 20px}
+.foto{aspect-ratio:4/3;border-radius:10px;background:var(--fondo);border:1.5px solid var(--borde);overflow:hidden;cursor:zoom-in;padding:0;display:flex;align-items:center;justify-content:center;font-size:30px;color:#bbb}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto.falta{cursor:default;flex-direction:column;font-size:26px}
+.foto.falta small{font-size:10px;color:#aaa;margin-top:2px}
+.video{padding:0 20px}
+.vbox{aspect-ratio:16/9;border-radius:12px;background:#1d1b3a;color:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.vbox iframe{width:100%;height:100%;border:0}
+.vplay{background:var(--naranja);color:var(--negro);border:0;font:inherit;font-weight:700;font-size:15px;border-radius:50px;padding:11px 22px;cursor:pointer}
+.vlink{display:inline-block;font-size:13px;font-weight:600;color:var(--naranja-oscuro);margin-top:7px}
+.vnota{font-size:12px;color:#aaa;margin-top:2px}
+.acc{padding:16px 20px 20px;margin-top:auto}
+.btn-ws{display:inline-flex;align-items:center;gap:6px;background:var(--verde-ws);color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:11px 18px}
+.btn-ws:hover{opacity:.88}
+a:focus-visible,button:focus-visible{outline:3px solid var(--negro);outline-offset:2px}
+
+h2{font-family:'Playfair Display',serif;font-size:26px;margin:34px 0 4px}
+.tabla-wrap{background:#fff;border-radius:16px;box-shadow:var(--sombra);overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--borde);text-align:center}
+th:first-child,td:first-child{text-align:left;font-weight:600;position:sticky;left:0;background:#f8f5f1}
+thead th{background:var(--negro);color:#fff;font-size:13px}
+thead th:first-child{background:var(--negro)}
+.si{color:var(--verde);font-weight:800}.no{color:var(--rojo);font-weight:800}
+tr.pv td{background:var(--suave);font-weight:800;color:var(--naranja-oscuro);font-size:16px}
+.nota{font-size:12.5px;color:#888;margin-top:10px}
+.info{background:var(--suave);border:1.5px solid #ffe0b2;border-radius:14px;padding:16px 20px;margin-top:22px;font-size:14px}
+footer{text-align:center;font-size:12px;color:#aaa;padding:0 16px 32px}
+footer a{color:#aaa}
+
+/* visor de fotos */
+.visor{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.visor.on{display:flex}
+.visor img{max-width:100%;max-height:86vh;border-radius:8px}
+.visor button{position:absolute;background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:22px;cursor:pointer}
+.v-x{top:14px;right:14px}.v-p{left:12px;top:50%}.v-n{right:12px;top:50%}
+.v-t{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="barra"><div class="barra-in">
+  <a href="index.html" aria-label="Musical da Capo, ir a la página principal"><img src="logo-musical.png" alt="Musical da Capo"></a>
+  <a class="volver" href="index.html">← Volver a la tienda</a>
+</div></div>
+
+<main>
+  <h1>🎹 Teclados y Pianos Digitales</h1>
+  <p class="intro">Cuatro modelos para empezar, aprender o estudiar con tacto de piano. Precios PVP con IVA incluido. Consulta disponibilidad por WhatsApp o pásate por la tienda a probarlos.</p>
+
+  <div class="grid" id="grid"></div>
+
+  <h2>Comparativa rápida</h2>
+  <p class="intro" style="margin-bottom:12px">Todos los modelos incluyen salida de auriculares para practicar en silencio y adaptador de corriente.</p>
+  <div class="tabla-wrap"><table id="tabla"></table></div>
+  <p class="nota">Datos orientativos según la ficha de cada fabricante. Pregúntanos si dudas entre dos modelos.</p>
+
+  <div class="info">💬 <strong>¿No sabes cuál elegir?</strong> Cuéntanos la edad y el nivel de quien va a tocar y te aconsejamos. WhatsApp: <strong>695 90 83 61</strong> · Avenida de los Molinos 8, Córdoba.</div>
+</main>
+
+<footer>
+  © GABOU S.L. · Musical da Capo · <a href="legal.html#aviso-legal">Aviso legal</a> · <a href="legal.html#privacidad">Privacidad</a> · <a href="legal.html#cookies">Cookies</a>
+</footer>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Galería de fotos">
+  <button class="v-x" id="vx" aria-label="Cerrar">✕</button>
+  <button class="v-p" id="vp" aria-label="Anterior">‹</button>
+  <img id="vimg" alt="">
+  <button class="v-n" id="vn" aria-label="Siguiente">›</button>
+  <div class="v-t" id="vt"></div>
+</div>
+
+<script>
+/* ════════════════════════════════════════════════════════════
+   DATOS DE LOS MODELOS (aquí se edita todo)
+   · fotos: sube hasta 3 fotos por modelo a img/teclados/ con estos nombres
+   · video: pega aquí el ID de un vídeo de YouTube (lo que va detrás de v=)
+     Ej: https://www.youtube.com/watch?v=ABC123xyz  →  video: "ABC123xyz"
+   ════════════════════════════════════════════════════════════ */
+const COLS = [
+  'Teclas','Sensibilidad al tacto','Teclas contrapesadas (martillo)','Sonidos / tonos','Ritmos automáticos',
+  'Funciones de lección','Altavoces','USB MIDI','Entrada de audio','Pilas / batería','Dimensiones y peso',
+  'Adaptador incluido','Pedal de sustain incluido','Funda incluida'
+];
+const MODELOS = [
+  { marca:'Oqan', nombre:'QKB61', tipo:'Teclado de iniciación', precio:'72,50 €',
+    puntos:['61 teclas estándar','300 sonidos y 300 ritmos de acompañamiento','Funciones de lección para aprender','Altavoces estéreo integrados y salida de auriculares'],
+    fotos:['img/teclados/oqan-qkb61-1.jpg','img/teclados/oqan-qkb61-2.jpg','img/teclados/oqan-qkb61-3.jpg'],
+    video:'',
+    datos:['61 estándar',false,false,'300 sonidos','300 ritmos',true,'Estéreo integrado',false,'Aux In (jack)',false,'90,8 × 20,5 × 7 cm',true,false,false] },
+  { marca:'Casio Casiotone', nombre:'CT-S300', tipo:'Teclado de aprendizaje', precio:'175 €',
+    puntos:['61 teclas con sensibilidad al tacto','400 tonos (polifonía 48) y 77 ritmos','Funciones de lección y USB MIDI','Funciona con 6 pilas AA: llévalo donde quieras · solo 3,3 kg'],
+    fotos:['img/teclados/casio-ct-s300-1.jpg','img/teclados/casio-ct-s300-2.jpg','img/teclados/casio-ct-s300-3.jpg'],
+    video:'',
+    datos:['61 estándar',true,false,'400 tonos (polif. 48)','77 ritmos',true,'2,5 W + 2,5 W (5 W)',true,'Audio In (jack)','6 pilas AA','93 × 25,6 × 7,3 cm · 3,3 kg',true,false,false] },
+  { marca:'Casio', nombre:'CDP-S110', tipo:'Piano de estudio ultrafino', precio:'300 €',
+    puntos:['88 teclas contrapesadas con acción de martillo','10 tonos de piano HD (polifonía 64)','Lecciones vía App y USB MIDI','Incluye pedal de sustain Casio SP-3 · altavoces 8 W + 8 W'],
+    fotos:['img/teclados/casio-cdp-s110-1.jpg','img/teclados/casio-cdp-s110-2.jpg','img/teclados/casio-cdp-s110-3.jpg'],
+    video:'',
+    datos:['88 (rango completo)',true,true,'10 tonos piano HD (polif. 64)',false,'Vía App','8 W + 8 W (16 W)',true,'Audio In (jack)','6 pilas AA','132,2 × 23,2 × 9,9 cm · 10,5 kg',true,'Casio SP-3',false] },
+  { marca:'Oqan', nombre:'QP100', tipo:'Piano portátil potente', precio:'329 €',
+    puntos:['88 teclas contrapesadas con sensibilidad al tacto','169 sonidos y altavoces potentes 25 W + 25 W','Batería recargable, USB MIDI y MP3 por USB','Incluye pedal de sustain y funda acolchada'],
+    fotos:['img/teclados/oqan-qp100-1.jpg','img/teclados/oqan-qp100-2.jpg','img/teclados/oqan-qp100-3.jpg'],
+    video:'',
+    datos:['88 (rango completo)',true,true,'169 sonidos',false,false,'25 W + 25 W (50 W)',true,'MP3 USB / Audio In','Batería recargable','129,5 × 25 × 10 cm · 12,6 kg',true,true,'Acolchada'] }
+];
+
+const $ = id => document.getElementById(id);
+const nomFull = m => (m.marca + ' ' + m.nombre).trim();
+
+/* ── Tarjetas ── */
+$('grid').innerHTML = MODELOS.map((m, i) => {
+  const msg = encodeURIComponent('Hola, me interesa el ' + nomFull(m) + ' (' + m.precio + ')');
+  const busq = encodeURIComponent(nomFull(m) + ' reseña');
+  const fotos = m.fotos.map((f, j) =>
+    `<button class="foto" data-m="${i}" data-f="${j}" aria-label="Ampliar foto ${j + 1} de ${nomFull(m)}">
+       <img src="${f}" alt="${nomFull(m)}, foto ${j + 1}" loading="lazy" onerror="this.parentElement.classList.add('falta');this.parentElement.innerHTML='🎹<small>Foto próximamente</small>'">
+     </button>`).join('');
+  const video = m.video
+    ? `<div class="vbox" id="vb${i}"><button class="vplay" data-v="${i}">▶ Ver reseña en vídeo</button></div>
+       <div class="vnota">El vídeo se carga de YouTube al pulsar el botón.</div>`
+    : '';
+  return `<article class="card">
+    <div class="cab"><div class="marca">${m.marca}</div><div class="nombre">${m.nombre}</div><div class="tipo">${m.tipo}</div></div>
+    <div class="precio"><b>${m.precio}</b><span>PVP · IVA incl.</span></div>
+    <ul class="puntos">${m.puntos.map(p => '<li>' + p + '</li>').join('')}</ul>
+    <div class="sub">Fotos</div>
+    <div class="fotos">${fotos}</div>
+    <div class="sub">Reseñas en vídeo</div>
+    <div class="video">${video}<a class="vlink" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${busq}">▶ Buscar reseñas del ${m.nombre} en YouTube ↗</a></div>
+    <div class="acc"><a class="btn-ws" target="_blank" href="https://wa.me/34695908361?text=${msg}">💬 Consultar disponibilidad</a></div>
+  </article>`;
+}).join('');
+
+/* ── Vídeo bajo demanda (youtube-nocookie, solo al pulsar) ── */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.vplay');
+  if (!b) return;
+  const i = +b.dataset.v;
+  $('vb' + i).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(MODELOS[i].video)}?autoplay=1&rel=0" title="Reseña de ${nomFull(MODELOS[i])}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+});
+
+/* ── Tabla comparativa ── */
+const celda = v => v === true ? '<span class="si">✔</span>' : v === false ? '<span class="no">✕</span>' : v;
+let t = '<thead><tr><th>Característica</th>' + MODELOS.map(m => '<th>' + nomFull(m) + '</th>').join('') + '</tr></thead><tbody>';
+COLS.forEach((c, r) => { t += '<tr><td>' + c + '</td>' + MODELOS.map(m => '<td>' + celda(m.datos[r]) + '</td>').join('') + '</tr>'; });
+t += '<tr class="pv"><td>PRECIO PVP</td>' + MODELOS.map(m => '<td>' + m.precio + '</td>').join('') + '</tr></tbody>';
+$('tabla').innerHTML = t;
+
+/* ── Visor de fotos ── */
+let vm = 0, vf = 0;
+function abrir(m, f) {
+  vm = m; vf = f;
+  $('vimg').src = MODELOS[m].fotos[f];
+  $('vimg').alt = nomFull(MODELOS[m]) + ', foto ' + (f + 1);
+  $('vt').textContent = nomFull(MODELOS[m]) + ' · ' + (f + 1) + '/' + MODELOS[m].fotos.length;
+  $('visor').classList.add('on');
+}
+function mover(d) { const n = MODELOS[vm].fotos.length; abrir(vm, (vf + d + n) % n); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('.foto');
+  if (b && !b.classList.contains('falta')) abrir(+b.dataset.m, +b.dataset.f);
+});
+$('vx').onclick = () => $('visor').classList.remove('on');
+$('vp').onclick = () => mover(-1);
+$('vn').onclick = () => mover(1);
+$('visor').addEventListener('click', e => { if (e.target === $('visor')) $('visor').classList.remove('on'); });
+document.addEventListener('keydown', e => {
+  if (!$('visor').classList.contains('on')) return;
+  if (e.key === 'Escape') $('visor').classList.remove('on');
+  if (e.key === 'ArrowLeft') mover(-1);
+  if (e.key === 'ArrowRight') mover(1);
+});
+</script>
+</body>
+</html>
