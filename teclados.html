@@ -31,6 +31,8 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(26px,5vw,38px);font-weig
 .precio{display:flex;align-items:baseline;gap:8px;padding:6px 20px 0}
 .precio b{font-size:32px;font-weight:800;color:var(--naranja-oscuro)}
 .precio span{font-size:12px;color:#999}
+.soporte{margin:8px 20px 0;background:var(--suave);border:1.5px solid #ffe0b2;border-radius:10px;padding:8px 12px;font-size:13.5px}
+.soporte b{color:var(--naranja-oscuro)}
 .puntos{list-style:none;padding:10px 20px 4px}
 .puntos li{font-size:14px;padding-left:22px;position:relative;margin-bottom:3px}
 .puntos li::before{content:'✔';position:absolute;left:0;color:var(--verde);font-weight:700}
@@ -120,29 +122,29 @@ footer a{color:#aaa}
 const COLS = [
   'Teclas','Sensibilidad al tacto','Teclas contrapesadas (martillo)','Sonidos / tonos','Ritmos automáticos',
   'Funciones de lección','Altavoces','USB MIDI','Entrada de audio','Pilas / batería','Dimensiones y peso',
-  'Adaptador incluido','Pedal de sustain incluido','Funda incluida'
+  'Adaptador incluido','Pedal de sustain incluido','Funda incluida','Soporte opcional (PVP)'
 ];
 const MODELOS = [
   { marca:'Oqan', nombre:'QKB61', tipo:'Teclado de iniciación', precio:'72,50 €',
     puntos:['61 teclas estándar','300 sonidos y 300 ritmos de acompañamiento','Funciones de lección para aprender','Altavoces estéreo integrados y salida de auriculares'],
     fotos:['img/teclados/oqan-qkb61-1.jpg','img/teclados/oqan-qkb61-2.jpg','img/teclados/oqan-qkb61-3.jpg'],
     video:'',
-    datos:['61 estándar',false,false,'300 sonidos','300 ritmos',true,'Estéreo integrado',false,'Aux In (jack)',false,'90,8 × 20,5 × 7 cm',true,false,false] },
+    datos:['61 estándar',false,false,'300 sonidos','300 ritmos',true,'Estéreo integrado',false,'Aux In (jack)',false,'90,8 × 20,5 × 7 cm',true,false,false,'—'] },
   { marca:'Casio Casiotone', nombre:'CT-S300', tipo:'Teclado de aprendizaje', precio:'175 €',
     puntos:['61 teclas con sensibilidad al tacto','400 tonos (polifonía 48) y 77 ritmos','Funciones de lección y USB MIDI','Funciona con 6 pilas AA: llévalo donde quieras · solo 3,3 kg'],
     fotos:['img/teclados/casio-ct-s300-1.jpg','img/teclados/casio-ct-s300-2.jpg','img/teclados/casio-ct-s300-3.jpg'],
     video:'',
-    datos:['61 estándar',true,false,'400 tonos (polif. 48)','77 ritmos',true,'2,5 W + 2,5 W (5 W)',true,'Audio In (jack)','6 pilas AA','93 × 25,6 × 7,3 cm · 3,3 kg',true,false,false] },
-  { marca:'Casio', nombre:'CDP-S110', tipo:'Piano de estudio ultrafino', precio:'300 €',
+    datos:['61 estándar',true,false,'400 tonos (polif. 48)','77 ritmos',true,'2,5 W + 2,5 W (5 W)',true,'Audio In (jack)','6 pilas AA','93 × 25,6 × 7,3 cm · 3,3 kg',true,false,false,'—'] },
+  { marca:'Casio', nombre:'CDP-S110', tipo:'Piano de estudio ultrafino', precio:'300 €', soporte:{n:'Soporte Casio CS-46P', p:'99 €'},
     puntos:['88 teclas contrapesadas con acción de martillo','10 tonos de piano HD (polifonía 64)','Lecciones vía App y USB MIDI','Incluye pedal de sustain Casio SP-3 · altavoces 8 W + 8 W'],
     fotos:['img/teclados/casio-cdp-s110-1.jpg','img/teclados/casio-cdp-s110-2.jpg','img/teclados/casio-cdp-s110-3.jpg'],
     video:'',
-    datos:['88 (rango completo)',true,true,'10 tonos piano HD (polif. 64)',false,'Vía App','8 W + 8 W (16 W)',true,'Audio In (jack)','6 pilas AA','132,2 × 23,2 × 9,9 cm · 10,5 kg',true,'Casio SP-3',false] },
-  { marca:'Oqan', nombre:'QP100', tipo:'Piano portátil potente', precio:'329 €',
+    datos:['88 (rango completo)',true,true,'10 tonos piano HD (polif. 64)',false,'Vía App','8 W + 8 W (16 W)',true,'Audio In (jack)','6 pilas AA','132,2 × 23,2 × 9,9 cm · 10,5 kg',true,'Casio SP-3',false,'CS-46P · 99 €'] },
+  { marca:'Oqan', nombre:'QP100', tipo:'Piano portátil potente', precio:'329 €', soporte:{n:'Soporte Oqan SPK100', p:'69 €'},
     puntos:['88 teclas contrapesadas con sensibilidad al tacto','169 sonidos y altavoces potentes 25 W + 25 W','Batería recargable, USB MIDI y MP3 por USB','Incluye pedal de sustain y funda acolchada'],
     fotos:['img/teclados/oqan-qp100-1.jpg','img/teclados/oqan-qp100-2.jpg','img/teclados/oqan-qp100-3.jpg'],
     video:'',
-    datos:['88 (rango completo)',true,true,'169 sonidos',false,false,'25 W + 25 W (50 W)',true,'MP3 USB / Audio In','Batería recargable','129,5 × 25 × 10 cm · 12,6 kg',true,true,'Acolchada'] }
+    datos:['88 (rango completo)',true,true,'169 sonidos',false,false,'25 W + 25 W (50 W)',true,'MP3 USB / Audio In','Batería recargable','129,5 × 25 × 10 cm · 12,6 kg',true,true,'Acolchada','SPK100 · 69 €'] }
 ];
 
 const $ = id => document.getElementById(id);
@@ -163,6 +165,7 @@ $('grid').innerHTML = MODELOS.map((m, i) => {
   return `<article class="card">
     <div class="cab"><div class="marca">${m.marca}</div><div class="nombre">${m.nombre}</div><div class="tipo">${m.tipo}</div></div>
     <div class="precio"><b>${m.precio}</b><span>PVP · IVA incl.</span></div>
+    ${m.soporte ? `<div class="soporte">🪑 <strong>Soporte opcional:</strong> ${m.soporte.n} · <b>${m.soporte.p}</b></div>` : ''}
     <ul class="puntos">${m.puntos.map(p => '<li>' + p + '</li>').join('')}</ul>
     <div class="sub">Fotos</div>
     <div class="fotos">${fotos}</div>
