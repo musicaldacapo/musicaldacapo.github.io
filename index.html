@@ -962,6 +962,30 @@
     </ul>
   </div>
 </div>
+    /* ── HORARIO ESPECIAL NAVIDAD ── */
+.hx-wrap { max-width: 960px; margin: 14px auto 0; padding: 0 16px; }
+.hx {
+  background: #fff; border: 2px solid #f1c40f; border-radius: 14px;
+  box-shadow: var(--sombra); overflow: hidden;
+}
+.hx-cab {
+  background: linear-gradient(135deg, #145f2b, #1e8a3c); color: #fff;
+  padding: 12px 20px; font-weight: 700; font-size: 15px;
+}
+.hx-lista { list-style: none; padding: 6px 20px 4px; }
+.hx-lista li {
+  display: flex; gap: 14px; align-items: baseline;
+  padding: 9px 0; border-bottom: 1px solid var(--gris-borde); font-size: 14px;
+}
+.hx-lista li:last-child { border-bottom: 0; }
+.hx-dia { flex: 0 0 190px; font-weight: 700; }
+.hx-hora { flex: 1; }
+.hx-nota { display: block; margin-top: 2px; font-size: 13px; color: var(--naranja-oscuro); font-weight: 600; }
+.hx-cerrado .hx-hora { color: var(--rojo); font-weight: 700; }
+@media (max-width: 640px) {
+  .hx-lista li { flex-direction: column; gap: 2px; }
+  .hx-dia { flex: none; }
+}
   </style>
 </head>
 <body>
